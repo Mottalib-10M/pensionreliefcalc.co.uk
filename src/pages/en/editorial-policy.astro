@@ -5,8 +5,8 @@ import { route } from '../../i18n/routes';
 const lang = 'en';
 ---
 <PageLayout title={`Editorial policy of ${SITE_NAMES[lang]}: law, tests, corrections`} description="Which laws and official pages Pension Relief Calc uses for pension tax relief, which sources it refuses, how the engine is tested, how announced rules are dated and how errors are fixed." lang={lang} noindex={true} breadcrumbs={[{ label: 'Editorial policy' }]} showAuthor={false}>
+  <header slot="bandeau" class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Editorial and corrections policy</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Editorial and corrections policy</h1>
     <p>People use these figures to decide how much to pay into a pension, whether to sign up for salary sacrifice or a car scheme, and whether to claim relief from HMRC. A rate in the wrong band or an allowance applied in the wrong order changes the answer, so every figure on the site points back to the law or the official page it came from.</p>
     <h2>Who is responsible</h2><p>{AUTHOR_NAME}, reachable at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
     <h2>The sources we use</h2>

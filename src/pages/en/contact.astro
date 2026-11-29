@@ -6,8 +6,8 @@ import { route } from '../../i18n/routes';
 const lang = 'en';
 ---
 <PageLayout title={`Contact ${SITE_NAMES[lang]}: a figure, a pension tax rule, the widget`} description="Write to Pension Relief Calc when a pension relief figure differs from HMRC’s, when a rule is missing or out of date, or to embed the pension tax relief calculator on your site." lang={lang} noindex={true} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <header slot="bandeau" class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Contact</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Contact</h1>
     <p>Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. A person reads every message.</p>
     <h2>Our figure differs from HMRC's</h2>
     <p>Tell us the tax year, your income before tax, how your scheme takes contributions, the amount paid and the figure in HMRC's calculation or letter. The usual reasons for a gap are a contribution entered net instead of gross, a net pay contribution counted twice, other income such as rent or interest, a tax code that already gives the relief, and payroll working month by month. If an official rule has changed, we update the parameter file, rerun the tests and date the change.</p>

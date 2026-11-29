@@ -70,6 +70,7 @@ const timeline = [
 ];
 ---
 <PageLayout title="Pension Tax Relief Calculator 2026/27: SIPP and Sacrifice" description="Pension tax relief calculator 2026/27: what a contribution costs by relief at source, net pay or salary sacrifice, the claim back, Scotland and the 2029 change." lang={lang} jsonLd={jsonLd} faqs={faqs} faqOuverte={0}>
+  <Fragment slot="bandeau">
   <header class="mb-3">
     <h1 class="text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">Pension tax relief calculator: what your contribution really costs, 2026/27</h1>
     <p class="mt-2 text-base text-navy-700 sm:text-lg">With pension tax relief, every {m(100 * (1 - P.relief.rasRate))} you pay into a pension becomes {m(100)}: the government adds the tax. Pay tax above 20% and you claim more back from HMRC (HM Revenue and Customs, the tax office).</p>
@@ -81,6 +82,7 @@ const timeline = [
     <ul class="mt-1 flex flex-wrap gap-2 sm:mt-0">{doors.map((x) => <li><a href={x.href} class="inline-block rounded-full border border-accent-500 bg-white px-3 py-1.5 text-sm font-medium text-accent-700 hover:bg-accent-50">{x.t}</a></li>)}</ul>
   </nav>
   <div data-outil class="mb-4"><Tool tool={{ kind: 'tool:relief', props: { salary: 45000, amount: 3000 } }} primary={true} /></div>
+  </Fragment>
   <p class="mb-8 text-sm text-navy-600">HMRC rates · {AUTHOR_NAME} · <a href={route('method', lang)} class="underline hover:text-navy-900">How the sums are done</a> · <a href={route('about', lang)} class="underline hover:text-navy-900">About this site</a></p>
 
   <section id="start" class="not-prose mb-10" aria-labelledby="start-title">

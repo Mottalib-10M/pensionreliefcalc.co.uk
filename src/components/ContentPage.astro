@@ -63,7 +63,7 @@ const mots = (x: string) => x.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boole
 const reading = !page.tool && mots(intro) + mots(resume) + 40 >= 248;
 ---
 <PageLayout title={page.title} description={page.description} lang={lang} jsonLd={jsonLd} faqs={faqs} related={related} sources={sources} breadcrumbs={[{ label: page.nav }]} dateEnHaut={reading}>
-  <article>
+  <Fragment slot="bandeau">
     <header class="mb-3">
       <p class="kicker">{groupLabel(page.group)}</p>
       <h1 class="mt-1 text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">{page.h1}</h1>
@@ -72,8 +72,10 @@ const reading = !page.tool && mots(intro) + mots(resume) + 40 >= 248;
     </header>
     {/* Tool page: the calculator comes straight after the title so its first field sits on the first
          screen (check-premier-ecran); the citable block follows it. Reading page: block first. */}
-    {!page.tool && <Clamp text={resume} id={`clamp-${page.id}`} class="mb-3" />}
     {page.tool && <div data-outil class="mb-4"><Tool tool={page.tool} primary={true} /></div>}
+  </Fragment>
+  <article>
+    {!page.tool && <Clamp text={resume} id={`clamp-${page.id}`} class="mb-3" />}
     {page.tool && <Clamp text={resume} id={`clamp-${page.id}`} class="mb-3" />}
     {page.mini && <div class="mb-4"><Tool tool={page.mini} idPrefix="g" /></div>}
     <p class="mb-8 text-sm text-navy-600">{ui.reviewedBy} <a href={route('about', lang)} class="underline hover:text-navy-900">{AUTHOR_NAME}</a> · <a href={route('editorial', lang)} class="underline hover:text-navy-900">{ui.editorialPolicy}</a> · <a href={route('method', lang)} class="underline hover:text-navy-900">{label('method', lang)}</a></p>

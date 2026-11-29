@@ -11,7 +11,7 @@ const n = PAGES.length + 1;
 const nSrc = Object.keys(P.sources).length;
 ---
 <PageLayout title="Pension Relief Calc publisher: who does the sums, and how" description="Who works out pension tax relief for Pension Relief Calc, why it covers Scotland and all three methods, where its rules come from, and what it never sells." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path: route('about', lang) }])]} breadcrumbs={[{ label: 'About' }]}>
-  <header class="mb-6"><p class="kicker">About</p><h1 class="mt-1 text-3xl font-bold text-navy-900 md:text-4xl">Who does the sums on Pension Relief Calc</h1></header>
+  <header slot="bandeau" class="mb-6"><p class="kicker">About</p><h1 class="mt-1 text-3xl font-bold text-navy-900 md:text-4xl">Who does the sums on Pension Relief Calc</h1></header>
   <div class="prose prose-slate max-w-none">
     <div class="not-prose mb-6"><div class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</div><div class="text-navy-700">{AUTHOR_ROLE[lang]}</div></div>
     <p>Pension Relief Calc is published by Radif Partners, an independent company that builds free calculators on public rules. It is for UK savers who want to know what a pension contribution really costs them: an employee choosing between a SIPP and more salary sacrifice, a Scottish taxpayer unsure whether there is relief to claim, a parent on {'£'}65,000 facing the Child Benefit charge, someone on {'£'}110,000 who has heard of the 60% band, or a director planning a payment with carry forward.</p>
