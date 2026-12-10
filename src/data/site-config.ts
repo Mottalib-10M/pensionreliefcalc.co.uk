@@ -10,7 +10,8 @@ export const CURRENCY = 'GBP';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-11-07';
+// Date du dernier commit qui touche le contenu, écrite par scripts/date-maj.mjs (MASTERFACTORY IV.8.2).
+export { date as LAST_UPDATED } from './date-maj.json';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"en": "Independent publisher of UK pension tax relief and allowance calculators"};
 export const AUTHOR_DESC: Record<string, string> = {"en": "Radif Partners writes Pension Relief Calc from HMRC's own tables: the 2026 to 2027 Income Tax bands for England, Wales and Northern Ireland and the six Scottish rates, the pension schemes rates page for the annual allowance, taper and money purchase annual allowance back to 2016, Class 1 National Insurance for 2026 to 2027, and the company car appropriate percentages in ITEPA 2003 section 139 as amended by the Finance Acts 2023 and 2025. The engine is tested on HMRC's own worked examples. No pension provider, adviser or car leasing firm pays for the site."};

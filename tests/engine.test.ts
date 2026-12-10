@@ -182,4 +182,11 @@ describe('2027/28 figures used by the relief engine', () => {
     expect([Y.aa, Y.mpaa, Y.taperAdjusted]).toEqual([A.aa, A.mpaa, A.adjusted]);
     expect([Y.niRates.main, Y.niRates.upper]).toEqual([PRM.ni.mainRate, PRM.ni.upperRate]);
   });
+  // The 2027/28 page says only the starter and basic thresholds move in Scotland (gov.scot, 3 December 2026).
+  it('Scotland 2027/28: same rates, only the starter and basic bands move', () => {
+    const S0 = PRM.income.scotlandIncomeBands.slice(1), S1 = PRM.y2027.scotlandIncomeBands;
+    expect(S1.map((b) => b.rate)).toEqual(S0.map((b) => b.rate));
+    expect(S1.slice(3)).toEqual(S0.slice(3).map((b, i) => ({ ...b, propertyRate: S1[i + 3].propertyRate })));
+    expect([S1[0].to, S1[1].to]).toEqual([16676, 30117]);
+  });
 });

@@ -362,9 +362,25 @@
     "niRates": { "main": 0.08, "upper": 0.02 },
     "statePensionWeekly": 250.7,
     "childBenefit": { "eldestWeekly": 28, "otherWeekly": 18.55 },
-    "pensionsTaxAllowance": { "fullBelow": 13037, "goneAt": 13319, "withdrawPer": 3 }
+    "pensionsTaxAllowance": { "fullBelow": 13037, "goneAt": 13319, "withdrawPer": 3 },
+    "scotlandStatus": "proposed, Scottish Budget 3 December 2026, subject to the Scottish Rate Resolution",
+    "scotlandIncomeBands": [
+      { "name": "Starter rate", "from": 12571, "to": 16676, "rate": 0.19, "propertyRate": 0.25 },
+      { "name": "Basic rate", "from": 16677, "to": 30117, "rate": 0.2, "propertyRate": 0.26 },
+      { "name": "Intermediate rate", "from": 30118, "to": 43662, "rate": 0.21, "propertyRate": 0.27 },
+      { "name": "Higher rate", "from": 43663, "to": 75000, "rate": 0.42, "propertyRate": 0.48 },
+      { "name": "Advanced rate", "from": 75001, "to": 125140, "rate": 0.45, "propertyRate": 0.51 },
+      { "name": "Top rate", "from": 125141, "to": null, "rate": 0.48, "propertyRate": 0.54 }
+    ]
   },
   "sources": {
+    "gov_scot_2027": {
+      "url": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2027-to-2028/",
+      "label": {
+        "en": "Scottish Government, Scottish Income Tax: rates and bands 2027 to 2028 (proposed, Scottish Budget 3 December 2026)"
+      },
+      "read": "2026-12-10"
+    },
     "gov_ootlar_2027": {
       "url": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
       "label": {
@@ -381,18 +397,13 @@
       "url": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
       "label": {
         "en": "DWP, Proposed benefit and pension rates 2027 to 2028 (GOV.UK, 11 November 2026)"
-      }
+      },
+      "read": "2026-12-10"
     },
     "gov_rates": {
       "url": "https://www.gov.uk/income-tax-rates",
       "label": {
         "en": "GOV.UK, Income Tax rates and Personal Allowances (2026 to 2027)"
-      }
-    },
-    "scot_budget_2027": {
-      "url": "https://www.parliament.scot/-/media/files/committees/session-7/finance-committee/correspondence/2026/20261104-budget-bill-timetable-cab-sec-flg-to-fpac.pdf",
-      "label": {
-        "en": "Scottish Parliament, Finance and Public Administration Committee: letter of 4 November 2026 on the 2027-28 Budget Bill timetable (draft Budget on 3 December 2026)"
       }
     },
     "gov_scot": {
