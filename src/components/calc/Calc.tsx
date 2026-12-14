@@ -11,7 +11,7 @@ import NumberField from '../ui/NumberField';
 import SelectField from '../ui/SelectField';
 import StackedBar from '../ui/StackedBar';
 import { getTool } from '../../lib/tool-specs';
-import { readParams, num, updateURL } from '../../lib/url-state';
+import { readParams, num, updateURL, lienPartage } from '../../lib/url-state';
 import type { MiniInput } from '../../lib/mini-types';
 import MentionExemple from './MentionExemple';
 import { resultatExemple } from '../../lib/libelles-trame';
@@ -51,7 +51,7 @@ export default function Calc({ kind, defaults = {}, methodHref, idPrefix = 'c', 
     ? <SelectField key={i.id} id={fid(i.id)} label={i.label} value={String(v[i.id])} onChange={(x) => set(i.id)(Number(x))} options={i.options} help={i.help} />
     : <NumberField key={i.id} id={fid(i.id)} label={i.label} value={v[i.id]} onChange={set(i.id)} unit={i.unit} max={i.max} decimals={i.decimals} help={i.help} />;
   const main = spec.inputs.filter((i) => !(i.advanced || i.avance)), adv = spec.inputs.filter((i) => i.advanced || i.avance);
-  const share = () => { try { navigator.clipboard.writeText(window.location.href); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* clipboard refused */ } };
+  const share = () => { try { navigator.clipboard.writeText(lienPartage()); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* clipboard refused */ } };
   return (
     <div ref={root} data-chrome data-calc={kind} className="rechner border border-navy-300 bg-white p-4 sm:p-5">
       <div className="grid gap-6 lg:grid-cols-[1fr_minmax(0,26rem)]">
