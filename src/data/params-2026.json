@@ -344,7 +344,7 @@
     "changeDate": "2028-04-06"
   },
   "y2027": {
-    "_about": "Tax year 2027/28 as set at Budget 2026: HM Revenue & Customs, Overview of Tax Legislation and Rates, Annex A (updated 5 November 2026), and DWP proposed benefit and pension rates 2027 to 2028 (11 November 2026) for the State Pension and Child Benefit.",
+    "_about": "Tax year 2027/28 as set at Budget 2026: HM Revenue & Customs, Overview of Tax Legislation and Rates, Annex A (updated 5 November 2026), DWP proposed benefit and pension rates 2027 to 2028 (11 November 2026) for the State Pension, and HMRC rates and allowances for Child Benefit (provisional, updated 10 November 2026).",
     "taxYear": "2027/28",
     "taxYearLong": "6 April 2027 to 5 April 2028",
     "personalAllowance": 12570,
@@ -392,6 +392,13 @@
       "label": {
         "en": "HMRC, Maintaining the personal allowance and the basic rate limit until 5 April 2031 (GOV.UK)"
       }
+    },
+    "gov_child_benefit_2027": {
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-tax-credits-child-benefit-and-guardians-allowance/tax-credits-child-benefit-and-guardians-allowance",
+      "label": {
+        "en": "HMRC, Rates and allowances: tax credits, Child Benefit and Guardian's Allowance (GOV.UK, updated 10 November 2026)"
+      },
+      "read": "2026-12-24"
     },
     "gov_benefits_2027": {
       "url": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",

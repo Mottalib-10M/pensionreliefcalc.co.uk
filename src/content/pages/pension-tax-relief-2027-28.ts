@@ -12,7 +12,7 @@ export default definePage({
   order: 15,
   tool: { kind: 'tool:relief', props: { salary: SAL, amount: PAID, method: 0 } },
   related: ['higher-rate-pension-tax-relief', 'annual-allowance-calculator', 'salary-sacrifice-2029-cap', 'scottish-pension-tax-relief'],
-  sources: ['gov_ootlar_2027', 'gov_benefits_2027', 'gov_scot_2027', 'gov_freeze_2031', 'gov_rates', 'gov_scot'],
+  sources: ['gov_ootlar_2027', 'gov_benefits_2027', 'gov_child_benefit_2027', 'gov_scot_2027', 'gov_freeze_2031', 'gov_rates', 'gov_scot'],
   slug: 'pension-tax-relief-2027-28',
   nav: 'Pension tax relief 2027/28',
   card: 'The Budget 2026 figures for April 2027: frozen bands, the same allowances, a higher State Pension, and the relief a contribution gets.',
@@ -57,7 +57,7 @@ ${h.table(['Band', 'Rate', h.P.taxYear, `${Y.taxYear} (proposed)`], scotRows, `S
     ];
     const grid = [40000, 60000, 80000, 110000, 150000].map((s) => { const r = h.relief({ salary: s, method: 'ras', amount: PAID }); return [h.m(s), h.m(r.gross), h.m(r.claim), h.m(r.netCost), h.pc(r.effectiveRate)]; });
     return `<h2>Pension tax relief figures, ${h.P.taxYear} and ${Y.taxYear}</h2>
-<p>The ${Y.taxYear} column comes from the ${h.src('gov_ootlar_2027', 'Budget 2026 rates and allowances annex')}, which HMRC updated on 5 November 2026, and from the ${h.src('gov_benefits_2027', 'proposed benefit and pension rates')} for the State Pension and Child Benefit. The ${h.P.taxYear} column is the one the whole site uses (${h.src('gov_rates', 'GOV.UK, Income Tax rates')}). National Insurance thresholds are set per week in the annex; ${wk(Y.niWeekly.pt)} matches the yearly ${h.m(h.P.ni.primaryThreshold)} and ${wk(Y.niWeekly.uel)} the ${h.m(h.P.ni.upperEarningsLimit)} limit.</p>
+<p>The ${Y.taxYear} column comes from the ${h.src('gov_ootlar_2027', 'Budget 2026 rates and allowances annex')}, which HMRC updated on 5 November 2026, from the ${h.src('gov_benefits_2027', 'proposed benefit and pension rates')} for the State Pension, and from ${h.src('gov_child_benefit_2027', 'HMRC’s Child Benefit rates')}, where the 2027 to 2028 amount is marked provisional. The ${h.P.taxYear} column is the one the whole site uses (${h.src('gov_rates', 'GOV.UK, Income Tax rates')}). National Insurance thresholds are set per week in the annex; ${wk(Y.niWeekly.pt)} matches the yearly ${h.m(h.P.ni.primaryThreshold)} and ${wk(Y.niWeekly.uel)} the ${h.m(h.P.ni.upperEarningsLimit)} limit.</p>
 ${h.table(['Figure', h.P.taxYear, Y.taxYear], rows, 'England, Wales and Northern Ireland for Income Tax; National Insurance and benefits UK-wide.', ['l', 'r', 'r'])}
 <p>The freeze of the personal allowance and the bands runs to April 2031 (${h.src('gov_freeze_2031', 'HMRC policy paper')}), so a pay rise keeps pulling more income into the higher rate. That is the one way the 2027/28 figures change relief in practice: a salary that crosses the higher rate line in 2027 gets 40% relief on the part above it, where it got 20% before.</p>
 <h2>What a ${h.m(PAID)} contribution gets in ${Y.taxYear}</h2>

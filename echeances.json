@@ -1,5 +1,26 @@
 [
-  {"page": "/en/pension-tax-relief-2027-28/", "chiffre": "Taux et tranches écossais 2027/28 (votés) ; mêmes chiffres sur /en/ et /en/scottish-pension-tax-relief/", "source": "Scottish Rate Resolution 2027-28, Parlement écossais ; https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2027-to-2028/", "relireLe": "2027-02-28"},
-  {"page": "/en/pension-tax-relief-2027-28/", "chiffre": "Child Benefit 2027/28 (aîné £28.00, suivants £18.55)", "source": "GOV.UK, Child Benefit rates 2027 to 2028 (DWP/HMRC)", "relireLe": "2027-01-15"},
-  {"page": "/en/salary-sacrifice-2029-cap/", "chiffre": "Plafond de £2,000 du salary sacrifice : texte de loi et guide HMRC", "source": "https://www.gov.uk/government/publications/changes-to-salary-sacrifice-for-pensions-from-april-2029", "relireLe": "2027-03-31"}
+ {
+  "page": "/en/pension-tax-relief-2027-28/",
+  "chiffre": "Taux et tranches écossais 2027/28 (votés) ; mêmes chiffres sur /en/ et /en/scottish-pension-tax-relief/",
+  "source": "Scottish Rate Resolution 2027-28, Parlement écossais ; https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2027-to-2028/",
+  "relireLe": "2027-02-28"
+ },
+ {
+  "page": "/en/pension-tax-relief-2027-28/",
+  "chiffre": "Child Benefit 2027/28 (aîné £28.00, suivants £18.55) : relu le 2026-12-24 sur la page HMRC, valeur « provisional » (mise à jour du 10 novembre 2026) ; source corrigée sur la page. Retirer « provisional » quand HMRC l'enlève",
+  "source": "https://www.gov.uk/government/publications/rates-and-allowances-tax-credits-child-benefit-and-guardians-allowance/tax-credits-child-benefit-and-guardians-allowance",
+  "relireLe": "2027-03-31"
+ },
+ {
+  "page": "/en/salary-sacrifice-2029-cap/",
+  "chiffre": "Plafond de £2,000 du salary sacrifice : texte de loi et guide HMRC",
+  "source": "https://www.gov.uk/government/publications/changes-to-salary-sacrifice-for-pensions-from-april-2029",
+  "relireLe": "2027-03-31"
+ },
+ {
+  "page": "/en/",
+  "chiffre": "Calculateur : passage à l'année fiscale 2027/28 le 6 avril 2027. Taux et bandes du reste du Royaume-Uni officiels (Budget 2026, annexe A) ; tranches écossaises encore « proposed » : coder la bascule par la date une fois la Scottish Rate Resolution votée, avec choix d'année, sans retitrer",
+  "source": "gov.scot, Scottish Income Tax 2027 to 2028 ; GOV.UK, Budget 2026 annexe A",
+  "relireLe": "2027-04-01"
+ }
 ]
